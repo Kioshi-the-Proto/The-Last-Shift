@@ -17,7 +17,7 @@ resource_local_to_scene = true
 albedo_texture = SubResource("ViewportTexture_ehm3w")
 
 [sub_resource type="VideoStreamTheora" id="VideoStreamTheora_np86c"]
-file = "res://assets/music/HjHuKNmTRTpWmHwG.ogv"
+file = "res://assets/music/Is-This-The-First-Meme-Of-2024-_shorts-_memes-_meme-Thimblebottom-_480p_.ogv"
 
 [node name="World" type="Node3D" unique_id=2132121762]
 
@@ -81,7 +81,7 @@ mesh = SubResource("PlaneMesh_np86c")
 surface_material_override/0 = SubResource("StandardMaterial3D_gbp6r")
 
 [node name="SubViewport" type="SubViewport" parent="." unique_id=1225807918]
-size = Vector2i(480, 360)
+size = Vector2i(854, 480)
 
 [node name="SubViewportContainer" type="SubViewportContainer" parent="SubViewport" unique_id=1102926047]
 offset_right = 40.0
