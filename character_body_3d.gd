@@ -4,7 +4,7 @@ extends CharacterBody3D
 const CROUCH_SPEED = 2
 const CRAWL_SPEED = 1
 const WALKING_SPEED = 4
-const SPRINT_SPEED = 2
+const SPRINT_SPEED = 13
 const JUMP_VELOCITY = 4
 #true speed is set so we can change it
 var TRUE_SPEED = WALKING_SPEED
@@ -28,14 +28,18 @@ func _physics_process(delta: float) -> void:
 	# Handle jumps, hops, or skips (why did I say this)
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
-	
-	if Input.is_action_just_pressed("crouch"):
+	if Input.is_action_pressed("sprint"):
+		TRUE_SPEED = SPRINT_SPEED
+	elif Input.is_action_just_released("sprint"):
+		TRUE_SPEED = WALKING_SPEED
+	elif Input.is_action_just_pressed("crouch"):
 		if IS_CROUCHING == false:
 			movementStateChange("crouch")
 			TRUE_SPEED = CROUCH_SPEED
 		elif IS_CROUCHING == true: 
 			movementStateChange("uncrouch")
 			TRUE_SPEED = WALKING_SPEED
+		print(TRUE_SPEED)
 	elif Input.is_action_just_pressed("crawl"):
 		if IS_CRAWLING == false:
 			movementStateChange("crawl")
@@ -43,15 +47,17 @@ func _physics_process(delta: float) -> void:
 		elif IS_CRAWLING == true:
 			movementStateChange("uncrawl")
 			TRUE_SPEED = WALKING_SPEED
-			
+			print(TRUE_SPEED)
 #dif movement keys to do stuff
 	var input_dir := Input.get_vector("left", "right", "up", "down")
 #makes the direction of head to be front
 	var direction = (head.transform.basis*Vector3(input_dir.x,0,input_dir.y)).normalized()
 	if direction:
-		if Input.is_action_pressed("sprint"):
-			pass #maybe at fucntion later
 
+			
+			
+			
+			
 		velocity.x = direction.x * TRUE_SPEED
 		velocity.z = direction.z * TRUE_SPEED
 	

@@ -37,9 +37,8 @@ func _process(delta: float) -> void:
 func _on_talk_timer_timeout() -> void:
 	talking = true
 	timer2.start()
-	print("timer 1 happend")
+
 
 func _on_no_talk_timer_timeout() -> void:
 	talking = false
 	timer1.start()
-	print("timer 2 happend")
