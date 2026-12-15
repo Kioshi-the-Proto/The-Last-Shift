@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b81yusbh3q3d0"]
 
 [ext_resource type="PackedScene" uid="uid://cn84lijeb03cr" path="res://Player.tscn" id="1_f3sb7"]
+[ext_resource type="Environment" uid="uid://cqdw4yijbb3gl" path="res://assets/materials/night_time.tres" id="1_pkg7o"]
 [ext_resource type="PackedScene" uid="uid://47admg8637rk" path="res://assets/models/floor_tiles/floor_tiles_try_it.gltf" id="2_fj7yv"]
 [ext_resource type="Script" uid="uid://b51s3vtq1axyk" path="res://csg_box_3d.gd" id="3_036b0"]
 [ext_resource type="PackedScene" uid="uid://cmhypbc5ttpyp" path="res://scenes/regdor.tscn" id="4_aqk2v"]
@@ -24,6 +25,7 @@ file = "res://assets/music/Is-This-The-First-Meme-Of-2024-_shorts-_memes-_meme-T
 [node name="World" type="Node3D" unique_id=2132121762]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=986265765]
+environment = ExtResource("1_pkg7o")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=222108302]
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
@@ -71,7 +73,6 @@ transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -3.37883, 0, 119.6519)
 
 [node name="Regdor" parent="." unique_id=1006942703 instance=ExtResource("4_aqk2v")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -9.339979, 2.3405106, -2.02896)
-billboard = 0
 
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=975318281]
 offset_right = 40.0
@@ -128,6 +129,6 @@ transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, 
 transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, -3.4950461, 3.6700182, 9.599746)
 
 [node name="blockbench_export" parent="." unique_id=1551042702 instance=ExtResource("6_dwbse")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -6.856548, 0.078828074, 4.8558517)
+transform = Transform3D(-99.71886, 2.9519248, -6.8873563, 8.0778966e-07, 91.913536, 39.39418, 7.4932995, 39.28343, -91.65513, -6.856548, 0.7907078, -92.464035)
 
 [connection signal="timeout" from="CSGBox3D/Timer" to="CSGBox3D" method="_on_timer_timeout"]
