@@ -46,8 +46,6 @@ autostart = true
 [node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=587832097]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.067201, 0.52682877, 3.520972)
 use_collision = true
-collision_layer = 0
-collision_mask = 0
 size = Vector3(4.441284, 1, 1)
 
 [node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=271980068]
@@ -100,5 +98,32 @@ loop = true
 
 [node name="bing_kurger" parent="." unique_id=1938261087 instance=ExtResource("5_036b0")]
 transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, 7.841884, 1.2754718, 3.5775063)
+
+[node name="bing_kurger2" parent="." unique_id=1101521249 instance=ExtResource("5_036b0")]
+transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, 10.407835, 1.2754718, 3.5775063)
+
+[node name="bing_kurger3" parent="." unique_id=43485840 instance=ExtResource("5_036b0")]
+transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, 7.2114234, 3.0405617, 5.894891)
+
+[node name="bing_kurger4" parent="." unique_id=1702237740 instance=ExtResource("5_036b0")]
+transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, 7.2114234, 3.0405617, 7.0862207)
+
+[node name="bing_kurger5" parent="." unique_id=1558196256 instance=ExtResource("5_036b0")]
+transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, 7.4202394, 3.6666734, -0.028974533)
+
+[node name="bing_kurger6" parent="." unique_id=1190602516 instance=ExtResource("5_036b0")]
+transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, 7.4202394, 3.6666734, -1.7808137)
+
+[node name="bing_kurger7" parent="." unique_id=1862287839 instance=ExtResource("5_036b0")]
+transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, 1.1171298, 3.6700182, 9.599746)
+
+[node name="bing_kurger8" parent="." unique_id=1684281528 instance=ExtResource("5_036b0")]
+transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, -6.5044627, 3.6700182, 9.599746)
+
+[node name="bing_kurger9" parent="." unique_id=2133507068 instance=ExtResource("5_036b0")]
+transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, -0.7958063, 3.6700182, 9.599746)
+
+[node name="bing_kurger10" parent="." unique_id=525175308 instance=ExtResource("5_036b0")]
+transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, -3.4950461, 3.6700182, 9.599746)
 
 [connection signal="timeout" from="CSGBox3D/Timer" to="CSGBox3D" method="_on_timer_timeout"]
