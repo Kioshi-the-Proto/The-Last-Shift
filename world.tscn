@@ -128,6 +128,6 @@ transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, 
 transform = Transform3D(0.5, 0, 0, 0, -0.5, 7.54979e-08, 0, -7.54979e-08, -0.5, -3.4950461, 3.6700182, 9.599746)
 
 [node name="blockbench_export" parent="." unique_id=1551042702 instance=ExtResource("6_dwbse")]
-transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -6.856548, 0.078828074, 4.8558517)
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -6.856548, 0.078828074, 4.8558517)
 
 [connection signal="timeout" from="CSGBox3D/Timer" to="CSGBox3D" method="_on_timer_timeout"]
