@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://cmhypbc5ttpyp"]
 
 [ext_resource type="Texture2D" uid="uid://cc3lavnwthkj5" path="res://Untitledr.png" id="1_ng6rs"]
-[ext_resource type="Script" uid="uid://bx6tgvv06rjv7" path="res://sprite_3d.gd" id="2_ms44d"]
 [ext_resource type="Texture2D" uid="uid://cwru82o3dmvl8" path="res://Untitledr_talk.png" id="3_hmgt8"]
 [ext_resource type="Script" uid="uid://bhdspwerxhc1e" path="res://scripts/rot.gd" id="4_ms44d"]
 
@@ -57,28 +56,28 @@ _data = {
 &"talk": SubResource("Animation_gbfbk")
 }
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_np86c"]
-radius = 17.275484
+[sub_resource type="SphereShape3D" id="SphereShape3D_gbp6r"]
+radius = 4.378356
 
-[node name="Regdor" type="Sprite3D" unique_id=1006942703]
+[sub_resource type="SpriteFrames" id="SpriteFrames_np86c"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ng6rs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hmgt8")
+}],
+"loop": 1,
+"name": &"talk",
+"speed": 10.0
+}]
+
+[node name="Regdor" type="CharacterBody3D" unique_id=247704613]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
-billboard = 2
-texture = ExtResource("1_ng6rs")
-script = ExtResource("2_ms44d")
-
-[node name="Talk_Timer" type="Timer" parent="." unique_id=666245509]
-wait_time = 0.3
-one_shot = true
-
-[node name="No_Talk_Timer" type="Timer" parent="." unique_id=886543501]
-wait_time = 0.3
-one_shot = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1167810887]
 libraries/ = SubResource("AnimationLibrary_ioo17")
-
-[node name="rot" type="Node3D" parent="." unique_id=1052143802]
-script = ExtResource("4_ms44d")
 
 [node name="AreaLight3D" type="AreaLight3D" parent="." unique_id=1173656233]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0.72857094, 0)
@@ -87,10 +86,13 @@ light_indirect_energy = 2.901
 light_size = 1.0
 area_range = 23.845
 
-[node name="Area3D" type="Area3D" parent="." unique_id=1414548244]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1579251209]
+shape = SubResource("SphereShape3D_gbp6r")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=2065542067]
-shape = SubResource("SphereShape3D_np86c")
-
-[connection signal="timeout" from="Talk_Timer" to="." method="_on_talk_timer_timeout"]
-[connection signal="timeout" from="No_Talk_Timer" to="." method="_on_no_talk_timer_timeout"]
+[node name="Sprite3D" type="AnimatedSprite3D" parent="." unique_id=1366631556]
+sprite_frames = SubResource("SpriteFrames_np86c")
+animation = &"talk"
+autoplay = "talk"
+frame = 1
+frame_progress = 0.036670472
+script = ExtResource("4_ms44d")
