@@ -7,7 +7,3 @@
 # At The-Last Shift, we understand how AI is rapidly inproving, and we pledge our work to be made BY HAND, in collaboration with various support websites, and search quieries.
 
 # Lastly, to whoever is reading this, we want to thank you for your support in this project. It all started with one proposition, and grew rapidly. I do not suspect any one on the team imagined what it has become. so thank you.
-
-
-
-
